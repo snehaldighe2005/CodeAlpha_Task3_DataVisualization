@@ -72,12 +72,6 @@ CodeAlpha_DataVisualization/
 <table>
 <tr><th>File Name</th><th>Description</th></tr>
 <tr><td><code>sales_data.csv</code></td><td>Sample sales dataset</td></tr>
-<tr><td><code>monthly_sales.png</code></td><td>Monthly sales trend graph</td></tr>
-<tr><td><code>category_sales.png</code></td><td>Category-wise sales graph</td></tr>
-<tr><td><code>region_sales.png</code></td><td>Regional sales distribution graph</td></tr>
-<tr><td><code>top_products.png</code></td><td>Top 10 products graph</td></tr>
-<tr><td><code>sales_profit.png</code></td><td>Sales vs profit graph</td></tr>
-<tr><td><code>monthly_sales_profit.png</code></td><td>Monthly sales and profit graph</td></tr>
 <tr><td><code>app.py</code></td><td>Main dashboard application</td></tr>
 <tr><td><code>requirements.txt</code></td><td>Required Python libraries</td></tr>
 <tr><td><code>README.md</code></td><td>Project documentation</td></tr>
