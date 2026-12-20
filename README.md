@@ -61,12 +61,6 @@ CodeAlpha_DataVisualization/
 │ └── sales_data.csv
 │
 ├── outputs/
-│ ├── monthly_sales.png
-│ ├── category_sales.png
-│ ├── region_sales.png
-│ ├── top_products.png
-│ ├── sales_profit.png
-│ └── monthly_sales_profit.png
 │
 ├── app.py
 ├── requirements.txt
@@ -122,60 +116,6 @@ CodeAlpha_DataVisualization/
 <h1>📈 6. Graphs & Data Visualizations</h1>
 
 <p>The project includes six important data visualizations to analyze sales performance.</p>
-
-<h2>📅 1. Monthly Sales Trend – Line Chart</h2>
-<strong>Purpose:</strong> Identify monthly sales trends and fluctuations.
-
-<p align="center">
-<img src="./outputs/monthly_sales.png" alt="Monthly Sales Trend" width="800">
-<br>
-<strong>Figure 1: Monthly Sales Trend</strong>
-</p>
-
-<h2>📦 2. Category-wise Sales – Bar Chart</h2>
-<strong>Purpose:</strong> Compare sales performance across product categories.
-
-<p align="center">
-<img src="./outputs/category_sales.png" alt="Category-wise Sales" width="800">
-<br>
-<strong>Figure 2: Category-wise Sales</strong>
-</p>
-
-<h2>🌍 3. Region-wise Sales Distribution – Pie Chart</h2>
-<strong>Purpose:</strong> Understand regional sales contributions.
-
-<p align="center">
-<img src="./outputs/region_sales.png" alt="Region-wise Sales" width="650">
-<br>
-<strong>Figure 3: Region-wise Sales Distribution</strong>
-</p>
-
-<h2>🏆 4. Top 10 Products – Horizontal Bar Chart</h2>
-<strong>Purpose:</strong> Identify the ten highest revenue-generating products.
-
-<p align="center">
-<img src="./outputs/top_products.png" alt="Top 10 Products" width="800">
-<br>
-<strong>Figure 4: Top 10 Products</strong>
-</p>
-
-<h2>💰 5. Sales vs Profit – Scatter Plot</h2>
-<strong>Purpose:</strong> Analyze the relationship between sales and profit.
-
-<p align="center">
-<img src="./outputs/sales_profit.png" alt="Sales vs Profit" width="800">
-<br>
-<strong>Figure 5: Sales vs Profit</strong>
-</p>
-
-<h2>📊 6. Monthly Sales vs Profit – Grouped Bar Chart</h2>
-<strong>Purpose:</strong> Compare monthly sales revenue and profitability.
-
-<p align="center">
-<img src="./outputs/monthly_sales_profit.png" alt="Monthly Sales vs Profit" width="800">
-<br>
-<strong>Figure 6: Monthly Sales vs Profit</strong>
-</p>
 
 <h1>⭐ 7. Key Performance Indicators (KPIs)</h1>
 
