@@ -118,104 +118,63 @@ CodeAlpha_DataVisualization/
 
 <mark><strong>Note:</strong></mark> This sample dataset is generated for educational purposes and does not represent actual company sales.
 
+
 <h1>📈 6. Graphs & Data Visualizations</h1>
 
-The project includes <strong>six important data visualizations</strong> to analyze different aspects of sales performance.
+<p>The project includes six important data visualizations to analyze sales performance.</p>
 
 <h2>📅 1. Monthly Sales Trend – Line Chart</h2>
-
 <strong>Purpose:</strong> Identify monthly sales trends and fluctuations.
 
-<strong>X-axis:</strong> Month | <strong>Y-axis:</strong> Total Sales
-
 <p align="center">
-<img src="outputs/monthly_sales.png" alt="Monthly Sales Trend" width="800">
+<img src="./outputs/monthly_sales.png" alt="Monthly Sales Trend" width="800">
 <br>
 <strong>Figure 1: Monthly Sales Trend</strong>
 </p>
 
-<p align="center">
-<a href="outputs/monthly_sales.png">View Monthly Sales Graph</a>
-</p>
-
 <h2>📦 2. Category-wise Sales – Bar Chart</h2>
-
 <strong>Purpose:</strong> Compare sales performance across product categories.
 
-<strong>X-axis:</strong> Product Category | <strong>Y-axis:</strong> Total Sales
-
 <p align="center">
-<img src="outputs/category_sales.png" alt="Category-wise Sales" width="800">
+<img src="./outputs/category_sales.png" alt="Category-wise Sales" width="800">
 <br>
 <strong>Figure 2: Category-wise Sales</strong>
 </p>
 
-<p align="center">
-<a href="outputs/category_sales.png">View Category Sales Graph</a>
-</p>
-
 <h2>🌍 3. Region-wise Sales Distribution – Pie Chart</h2>
-
-<strong>Purpose:</strong> Understand the percentage contribution of each region.
-
-<strong>Regions:</strong> North, South, East, West
+<strong>Purpose:</strong> Understand regional sales contributions.
 
 <p align="center">
-<img src="outputs/region_sales.png" alt="Region-wise Sales" width="650">
+<img src="./outputs/region_sales.png" alt="Region-wise Sales" width="650">
 <br>
 <strong>Figure 3: Region-wise Sales Distribution</strong>
 </p>
 
-<p align="center">
-<a href="outputs/region_sales.png">View Region Sales Graph</a>
-</p>
-
 <h2>🏆 4. Top 10 Products – Horizontal Bar Chart</h2>
-
-<strong>Purpose:</strong> Identify the ten products generating the highest sales.
-
-<strong>X-axis:</strong> Total Sales | <strong>Y-axis:</strong> Product Name
+<strong>Purpose:</strong> Identify the ten highest revenue-generating products.
 
 <p align="center">
-<img src="outputs/top_products.png" alt="Top 10 Products" width="800">
+<img src="./outputs/top_products.png" alt="Top 10 Products" width="800">
 <br>
 <strong>Figure 4: Top 10 Products</strong>
 </p>
 
-<p align="center">
-<a href="outputs/top_products.png">View Top 10 Products Graph</a>
-</p>
-
 <h2>💰 5. Sales vs Profit – Scatter Plot</h2>
-
-<strong>Purpose:</strong> Analyze the relationship between sales revenue and profit.
-
-<strong>X-axis:</strong> Sales | <strong>Y-axis:</strong> Profit
+<strong>Purpose:</strong> Analyze the relationship between sales and profit.
 
 <p align="center">
-<img src="outputs/sales_profit.png" alt="Sales vs Profit" width="800">
+<img src="./outputs/sales_profit.png" alt="Sales vs Profit" width="800">
 <br>
 <strong>Figure 5: Sales vs Profit</strong>
 </p>
 
-<p align="center">
-<a href="outputs/sales_profit.png">View Sales vs Profit Graph</a>
-</p>
-
 <h2>📊 6. Monthly Sales vs Profit – Grouped Bar Chart</h2>
-
 <strong>Purpose:</strong> Compare monthly sales revenue and profitability.
 
-<strong>X-axis:</strong> Month | <strong>Y-axis:</strong> Amount
-
 <p align="center">
-<img src="outputs/monthly_sales_profit.png" alt="Monthly Sales vs Profit" width="800">
+<img src="./outputs/monthly_sales_profit.png" alt="Monthly Sales vs Profit" width="800">
 <br>
 <strong>Figure 6: Monthly Sales vs Profit</strong>
-</p>
-
-<p align="center">
-<a href="outputs/monthly_sales_profit.png">View Monthly Sales vs Profit Graph</a>
 </p>
 
 <h1>⭐ 7. Key Performance Indicators (KPIs)</h1>
